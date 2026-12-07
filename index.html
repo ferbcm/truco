@@ -5,6 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="description" content="Anotador de truco con fósforos, reglamento completo y variantes: argentino con y sin flor, de a 6, uruguayo y brasileño.">
 <title>Truco: anotador y reglas</title>
+<meta name="theme-color" content="#c8102e">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Truco">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/svg+xml" href="icon.svg">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Barlow:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -282,6 +291,7 @@ td.n{text-align:right;font-variant-numeric:tabular-nums;font-weight:700;white-sp
         <li><b>Son buenas:</b> lo que se dice cuando el tanto del rival le gana al tuyo, sin mostrar el propio.</li>
       </ul>
     </section>
+    <div class="colab"><p>¿Te sirve la web? Es gratis y sin publicidad. Si querés darme una mano para mantenerla, se agradece.</p><button class="colabBtn">Colaborá con la web</button></div>
   </div>
 </main>
 
@@ -360,19 +370,99 @@ td.n{text-align:right;font-variant-numeric:tabular-nums;font-weight:700;white-sp
         <dl class="kv"><dt>Partida</dt><dd>a 12 puntos</dd><dt>Clave</dt><dd>sin vira, manillas fijas</dd></dl>
       </article>
     </div>
+    <div class="colab"><p>¿Te sirve la web? Es gratis y sin publicidad. Si querés darme una mano para mantenerla, se agradece.</p><button class="colabBtn">Colaborá con la web</button></div>
   </div>
 </main>
 
+<!-- ============ INSTALAR ============ -->
+<style>
+.hero{display:flex;gap:16px;align-items:center;margin:4px 0 14px}
+.hero img{width:84px;height:84px;border-radius:20px;box-shadow:0 6px 16px rgba(0,0,0,.22);flex:none}
+.hero h2{font-size:clamp(26px,7vw,38px);margin:0 0 4px}
+.hero p{margin:0;color:var(--mute)}
+.done{display:none;background:color-mix(in srgb,var(--green) 14%,var(--paper));border-left:4px solid var(--green);padding:12px 14px;border-radius:0 12px 12px 0;margin:0 0 14px;font-weight:600}
+.inst{display:inline-flex;align-items:center;justify-content:center;height:52px;padding:0 22px;border-radius:14px;border:0;background:var(--red);color:#fff;font-weight:700;font-size:18px;margin:4px 0 16px}
+.inst[hidden]{display:none}
+.os{background:var(--paper);border:2px solid var(--line);border-radius:16px;padding:16px;margin:0 0 14px}
+.os.mine{border-color:var(--ink)}
+.os h3{font-size:22px;margin:0 0 2px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.os h3 small{font:700 12px Barlow,sans-serif;background:var(--ink);color:var(--paper);padding:3px 8px;border-radius:999px;display:none}
+.os.mine h3 small{display:inline-block}
+.os .sub{margin:0 0 10px;color:var(--mute);font-size:15px}
+.steps{list-style:none;counter-reset:s;padding:0;margin:0;display:grid;gap:10px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:34px minmax(0,1fr);gap:10px;align-items:start;font-size:16px}
+.steps li::before{content:counter(s);width:30px;height:30px;border-radius:50%;background:var(--red);color:#fff;display:flex;align-items:center;justify-content:center;font:400 15px 'Alfa Slab One',serif;margin-top:-2px}
+.glyph{display:inline-flex;vertical-align:-6px;width:26px;height:26px;border:1.5px solid var(--line);border-radius:7px;align-items:center;justify-content:center;background:var(--bg);margin:0 2px}
+.glyph svg{width:16px;height:16px;stroke:var(--blue);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.why{font-size:15px;color:var(--mute)}
+</style>
+<main class="view read" id="v-instalar">
+  <div class="page">
+    <div class="hero">
+      <img src="icon-180.png" alt="Ícono de la app: un ancho de espada sobre fondo rojo" width="84" height="84">
+      <div><h2>Tenela en el celu</h2><p>Agregala a la pantalla de inicio y se abre como una app, con este ícono y sin la barra del navegador.</p></div>
+    </div>
+    <div class="done" id="yaInst">Ya la estás usando instalada. ¡Listo!</div>
+    <button class="inst" id="instBtn" hidden>Instalar ahora</button>
+
+    <section class="os" id="os-ios">
+      <h3>iPhone <small>Tu celular</small></h3>
+      <p class="sub">Con Safari</p>
+      <ol class="steps">
+        <li><span>Abrí <b>ferbcm.github.io/truco</b> en Safari.</span></li>
+        <li><span>Tocá <b>Compartir</b> <span class="glyph"><svg viewBox="0 0 24 24"><path d="M12 3v12M7 8l5-5 5 5"/><path d="M5 12v8h14v-8"/></svg></span>, el cuadradito con la flecha para arriba. En los iPhone más nuevos, primero tocá los tres puntitos <span class="glyph"><svg viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.2"/><circle cx="12" cy="12" r="1.2"/><circle cx="19" cy="12" r="1.2"/></svg></span> de la barra de abajo.</span></li>
+        <li><span>Bajá en la lista y tocá <b>Agregar a inicio</b> <span class="glyph"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M12 8v8M8 12h8"/></svg></span>. Si no aparece, tocá <b>Ver más</b>.</span></li>
+        <li><span>Dejá el nombre <b>Truco</b> y tocá <b>Agregar</b>.</span></li>
+      </ol>
+    </section>
+
+    <section class="os" id="os-android">
+      <h3>Android <small>Tu celular</small></h3>
+      <p class="sub">Con Chrome</p>
+      <ol class="steps">
+        <li><span>Abrí <b>ferbcm.github.io/truco</b> en Chrome.</span></li>
+        <li><span>Tocá los tres puntitos <span class="glyph"><svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="1.2"/><circle cx="12" cy="12" r="1.2"/><circle cx="12" cy="19" r="1.2"/></svg></span> arriba a la derecha.</span></li>
+        <li><span>Elegí <b>Instalar app</b> o <b>Agregar a la pantalla principal</b>, según tu celular.</span></li>
+        <li><span>Confirmá con <b>Instalar</b>. El ícono aparece junto a tus otras apps.</span></li>
+      </ol>
+    </section>
+
+    <p class="why">Una vez instalada funciona aunque no tengas señal, ideal para el club o el campo. Los puntos se guardan en el celular.</p>
+    <div class="colab"><p>¿Te sirve la web? Es gratis y sin publicidad. Si querés darme una mano para mantenerla, se agradece.</p><button class="colabBtn">Colaborá con la web</button></div>
+  </div>
+</main>
+
+<!-- ============ COLABORAR ============ -->
+<style>
+.colab{margin:28px 0 8px;padding:18px 16px;border-radius:16px;background:var(--paper);border:2px dashed var(--gold);text-align:center}
+.colab p{margin:0 auto 12px;max-width:44ch;color:var(--mute);font-size:15.5px}
+.colabBtn{height:50px;padding:0 22px;border-radius:14px;border:0;background:var(--gold);color:#1b1400;font-weight:700;font-size:17px}
+.alias{display:flex;align-items:center;justify-content:center;gap:10px;margin:4px 0 6px;font:400 clamp(24px,7vw,30px)/1.1 'Alfa Slab One',serif;color:var(--ink);user-select:all;word-break:break-all}
+.mp{display:inline-block;font:700 13px Barlow,sans-serif;background:#00a8e8;color:#fff;padding:3px 9px;border-radius:999px;margin-bottom:12px}
+.copied{min-height:20px;font-size:14px;font-weight:600;color:var(--green);margin:0 0 10px}
+</style>
+<div class="ov" id="ovc" role="dialog" aria-modal="true" aria-labelledby="ovct">
+  <div class="card">
+    <h2 id="ovct">¡Gracias por colaborar!</h2>
+    <p>Transferí lo que quieras a este alias:</p>
+    <div class="alias" id="alias">ferab.mp</div>
+    <span class="mp">Mercado Pago</span>
+    <div class="copied" id="copied" aria-live="polite"></div>
+    <div class="row"><button id="ovcNo">Cerrar</button><button class="pri" id="ovcCopy">Copiar alias</button></div>
+  </div>
+</div>
+
 <!-- ============ PESTAÑAS ============ -->
 <style>
-.tabs{flex:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:var(--paper);border-top:2px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
-.tabs a{display:flex;align-items:center;justify-content:center;height:52px;text-decoration:none;color:var(--mute);font-weight:700;font-size:16px;border-top:4px solid transparent;margin-top:-2px}
+.tabs{flex:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:var(--paper);border-top:2px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+.tabs a{display:flex;align-items:center;justify-content:center;height:52px;text-decoration:none;color:var(--mute);font-weight:700;font-size:clamp(14px,3.9vw,16px);border-top:4px solid transparent;margin-top:-2px}
 .tabs a[aria-current=page]{color:var(--ink);border-top-color:var(--red)}
 </style>
 <nav class="tabs" aria-label="Secciones">
   <a href="#anotador" data-v="anotador">Anotador</a>
   <a href="#reglas" data-v="reglas">Reglas</a>
   <a href="#variantes" data-v="variantes">Variantes</a>
+  <a href="#instalar" data-v="instalar">Instalar</a>
 </nav>
 
 <!-- ============ DIÁLOGO ============ -->
@@ -400,7 +490,7 @@ td.n{text-align:right;font-variant-numeric:tabular-nums;font-weight:700;white-sp
 const $=id=>document.getElementById(id);
 
 /* ---------- vistas ---------- */
-const VIEWS=['anotador','reglas','variantes'];
+const VIEWS=['anotador','reglas','variantes','instalar'];
 function route(){
   const h=location.hash.slice(1),v=VIEWS.includes(h)?h:'anotador';
   for(const x of VIEWS)$('v-'+x).classList.toggle('on',x===v);
@@ -562,6 +652,35 @@ function calc(){
   $('res').innerHTML=`<div class="big">${env} de envido</div><p>${how}.</p>`+(flor?`<p><b>¡Flor!</b> Si se juega con flor, tenés ${fv} de flor y el envido no se canta.</p>`:'');
 }
 $('picks').addEventListener('change',calc);
+
+/* ---------- instalar ---------- */
+const ua=navigator.userAgent||'';
+const isIOS=/iPhone|iPad|iPod/.test(ua)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+const isAndroid=/Android/.test(ua);
+const mine=isIOS?'os-ios':isAndroid?'os-android':null;
+if(mine){const el=$(mine);el.classList.add('mine');el.parentNode.insertBefore(el,$('os-ios'));}
+let standalone=false;
+try{standalone=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;}catch(e){}
+if(standalone)$('yaInst').style.display='block';
+let deferred=null;
+addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferred=e;$('instBtn').hidden=false;});
+$('instBtn').addEventListener('click',async()=>{if(!deferred)return;deferred.prompt();try{await deferred.userChoice;}catch(e){}deferred=null;$('instBtn').hidden=true;});
+addEventListener('appinstalled',()=>{$('instBtn').hidden=true;$('yaInst').style.display='block';});
+if('serviceWorker' in navigator&&/github\.io$/.test(location.hostname)){try{navigator.serviceWorker.register('sw.js').catch(()=>{});}catch(e){}}
+
+/* ---------- colaborar ---------- */
+const ALIAS='ferab.mp';
+const ovc=$('ovc');
+document.querySelectorAll('.colabBtn').forEach(b=>b.addEventListener('click',()=>{$('copied').textContent='';ovc.classList.add('on');$('ovcCopy').focus();}));
+$('ovcNo').addEventListener('click',()=>ovc.classList.remove('on'));
+ovc.addEventListener('click',e=>{if(e.target===ovc)ovc.classList.remove('on');});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')ovc.classList.remove('on');});
+$('ovcCopy').addEventListener('click',async()=>{
+  let ok=false;
+  try{await navigator.clipboard.writeText(ALIAS);ok=true;}catch(e){}
+  if(!ok){try{const r=document.createRange();r.selectNodeContents($('alias'));const sel=getSelection();sel.removeAllRanges();sel.addRange(r);ok=document.execCommand('copy');}catch(e){}}
+  $('copied').textContent=ok?'Alias copiado. Pegalo en Mercado Pago o en tu banco.':'Mantené apretado el alias para copiarlo.';
+});
 
 render();calc();route();
 }

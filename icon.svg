@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="bg" cx="35%" cy="25%" r="85%"><stop offset="0" stop-color="#e2233f"/><stop offset="1" stop-color="#9e0b23"/></radialGradient>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="6" dy="14" stdDeviation="12" flood-color="#3a0010" flood-opacity=".45"/></filter>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <g transform="translate(118 -18) scale(.78)">
+  <!-- carta de atrás -->
+  <g transform="rotate(-14 256 270)" filter="url(#sh)">
+    <rect x="132" y="92" width="232" height="340" rx="22" fill="#f4ecd8"/>
+    <rect x="150" y="110" width="196" height="304" rx="12" fill="none" stroke="#a87400" stroke-width="6"/>
+    <circle cx="248" cy="262" r="56" fill="#e8b100" stroke="#a87400" stroke-width="8"/>
+    <circle cx="248" cy="262" r="32" fill="none" stroke="#a87400" stroke-width="6"/>
+  </g>
+  <!-- ancho de espada -->
+  <g transform="rotate(9 256 270)" filter="url(#sh)">
+    <rect x="148" y="86" width="232" height="340" rx="22" fill="#fffdf8"/>
+    <path d="M166 104H228M234 104H294M300 104H362M166 408H228M234 408H294M300 408H362M166 104V408M362 104V408" stroke="#1d3b8b" stroke-width="6" fill="none"/>
+    <text x="180" y="150" font-family="Georgia,serif" font-weight="700" font-size="46" fill="#1d3b8b">1</text>
+    <g transform="translate(264 258)">
+      <path d="M0 -128l16 20v150h-32v-150z" fill="#d7deeb" stroke="#1d3b8b" stroke-width="6" stroke-linejoin="round"/>
+      <path d="M0 -104v140" stroke="#1d3b8b" stroke-width="4"/>
+      <rect x="-62" y="40" width="124" height="22" rx="11" fill="#e8b100" stroke="#a87400" stroke-width="5"/>
+      <rect x="-11" y="62" width="22" height="44" fill="#1d3b8b"/>
+      <circle cx="0" cy="116" r="15" fill="#e8b100" stroke="#a87400" stroke-width="5"/>
+    </g>
+  </g>
+</g>
+  <!-- papelito con fósforos -->
+  <g transform="rotate(-7 170 360)" filter="url(#sh)">
+    <rect x="40" y="226" width="262" height="250" rx="16" fill="#fffdf8"/>
+    <path d="M40 270H302M40 314H302M40 358H302M40 402H302M40 446H302" stroke="#d6e1f2" stroke-width="3"/>
+    <g stroke-linecap="round">
+      <g stroke="#9c6b2f" stroke-width="22"><path d="M92 268H254M262 276V438M254 446H92M84 438V276M118 302L232 416"/></g>
+      <g stroke="#e9c28a" stroke-width="15"><path d="M92 268H254M262 276V438M254 446H92M84 438V276M118 302L232 416"/></g>
+    </g>
+    <g fill="#c8102e" stroke="#6e0717" stroke-width="5">
+      <circle cx="88" cy="268" r="15"/><circle cx="262" cy="270" r="15"/><circle cx="260" cy="446" r="15"/><circle cx="84" cy="442" r="15"/><circle cx="114" cy="298" r="14"/>
+    </g>
+  </g>
+</svg>
