@@ -27,6 +27,8 @@
 *{box-sizing:border-box;min-width:0}
 html,body{height:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip;height:100vh;height:100dvh;display:flex;flex-direction:column;-webkit-tap-highlight-color:transparent;padding:env(safe-area-inset-top) env(safe-area-inset-right) 0 env(safe-area-inset-left)}
+html,body,button,select,a,input,.tap,.board{touch-action:manipulation}
+.board,.btns,.tap{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 button,select{font:inherit;color:inherit;cursor:pointer}
 button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 h2,h3{font-family:'Alfa Slab One',serif;font-weight:400;line-height:1.1;text-wrap:balance}
